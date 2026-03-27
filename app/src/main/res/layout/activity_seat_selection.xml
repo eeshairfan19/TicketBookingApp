@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical">
+    <LinearLayout
+        android:id="@+id/topLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_weight="1"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/movieTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/red"
+            android:text="Movie title"
+            android:textSize="30sp"
+            android:textColor="@color/white"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/seatCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:text="Seats: 0"
+            android:textColor="@color/black"
+            android:layout_weight="0.5"/>
+
+        <TextView
+            android:id="@+id/totalPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/red"
+            android:text="Rs 0"
+            android:layout_weight="0.5"
+            android:textColor="@color/white"/>
+    </LinearLayout>
+
+
+    <!-- SEATS GRID -->
+    <GridLayout
+        android:id="@+id/seatGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:padding="10dp"
+        android:layout_weight="1"
+
+        app:layout_constraintTop_toBottomOf="@id/topLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Example seats (repeat pattern) -->
+        <Button android:id="@+id/seatA1" android:backgroundTint="@color/light_grey" android:text="A1" android:textColor="@color/black" />
+        <Button android:id="@+id/seatA2" android:backgroundTint="@color/light_grey" android:text="A2" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA3" android:text="A3" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA4" android:text="A4" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA5" android:text="A5" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA6" android:text="A6" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA7" android:text="A7" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA8" android:text="A8" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA9" android:text="A9" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA10" android:text="A10" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA11" android:text="A11" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA12" android:text="A12" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+        <Button android:id="@+id/seatA13" android:text="A13" android:backgroundTint="@color/light_grey" android:textColor="@color/black"/>
+
+    </GridLayout>
+
+
+    <!-- BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnBookSeats"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Book Seats"
+            android:backgroundTint="@color/red"/>
+
+        <Button
+            android:id="@+id/btnProceed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Proceed to Snacks"
+            android:backgroundTint="@color/white"
+            android:textColor="@color/black"/>
+    </LinearLayout>
+</LinearLayout>
